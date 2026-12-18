@@ -1,0 +1,124 @@
+/* Variables: paleta tomada de la imagen de referencia (cerezo en flor) */
+:root{
+  --lima:#C8CB24; --naranja:#FF973E; --magenta:#E7005E; --rosa:#FFAAD1; --cielo:#C0DEFF;
+  --tinta:#3B0F2A; --papel:#FFF7FB; --blanco:#FFFFFF;
+  --fuente-titulo:"Young Serif",Georgia,serif;
+  --fuente-texto:"DM Sans",Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fuente-texto);line-height:1.7;color:var(--tinta);background:var(--blanco)}
+h1,h2,h3{font-family:var(--fuente-titulo);font-weight:400;line-height:1.2}
+h1{font-size:46px} h2{font-size:32px;margin-bottom:12px} h3{font-size:22px}
+p{font-size:18px}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--magenta);outline-offset:3px}
+.container{width:85%;max-width:1200px;margin:auto}
+.seccion{padding:80px 0}
+.seccion-rosa{background:var(--papel)}
+.intro{max-width:60ch;margin-bottom:36px}
+
+/* Barra superior */
+.topbar{background:var(--tinta);color:var(--blanco);font-size:14px}
+.topbar a{color:var(--blanco);text-decoration:none;margin-right:16px}
+.topbar-flex{display:flex;justify-content:space-between;padding:6px 0}
+.topbar-redes a{margin:0 0 0 14px}
+
+/* Cabecera y menú */
+.cabecera{background:var(--blanco);position:sticky;top:0;z-index:1000;border-bottom:3px solid var(--rosa);padding:10px 0}
+.header-flex{display:flex;justify-content:space-between;align-items:center;position:relative}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--magenta);font-family:var(--fuente-titulo);font-size:26px}
+.logo img{width:40px;height:40px}
+.header-toggle{display:none;font-size:1.8rem;background:none;border:none;color:var(--tinta);cursor:pointer;padding:4px 10px}
+.header-menu a{display:inline-block;text-decoration:none;color:var(--tinta);padding:6px 16px;border-radius:30px;transition:.3s}
+.header-menu a:hover{background:var(--rosa)}
+.header-menu a[aria-current="page"]{background:var(--magenta);color:var(--blanco)}
+
+/* Botones */
+.boton{display:inline-block;background:var(--magenta);color:var(--blanco);text-decoration:none;font:inherit;font-weight:700;padding:14px 28px;border:none;border-radius:40px;cursor:pointer;margin-top:18px;transition:.3s}
+.boton:hover{background:var(--tinta)}
+.boton-claro{background:var(--blanco);color:var(--tinta);border:2px solid var(--tinta);margin-left:10px}
+.boton-claro:hover{background:var(--lima);color:var(--tinta)}
+
+/* Portada: Flexbox con dos columnas de distinto ancho */
+.portada{background:var(--cielo);padding:70px 0 0}
+.portada-flex{display:flex;align-items:flex-end;gap:50px}
+.portada-texto{flex:3;padding-bottom:70px}
+.portada-texto h1{margin-bottom:16px}
+.portada-foto{flex:2}
+.portada-foto img{width:100%;border-radius:999px 999px 0 0;aspect-ratio:3/4;object-fit:cover;border:8px solid var(--blanco);border-bottom:none}
+
+/* Galería con CSS Grid */
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.tarjeta{background:var(--blanco);border:2px solid var(--rosa);border-radius:20px 20px 6px 6px;overflow:hidden;display:flex;flex-direction:column}
+.tarjeta img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.tarjeta-cuerpo{padding:20px;display:flex;flex-direction:column;flex:1}
+.tarjeta p{font-size:16px;margin-top:6px}
+.precio{margin-top:auto;padding-top:12px;font-weight:700;color:var(--magenta);font-size:20px}
+
+/* Pasos (secuencia real) */
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none}
+.pasos li{border-top:6px solid var(--lima);padding-top:14px}
+.pasos li:nth-child(2){border-color:var(--naranja)}
+.pasos li:nth-child(3){border-color:var(--magenta)}
+.pasos strong{display:block;font-family:var(--fuente-titulo);font-size:22px;font-weight:400}
+
+/* Título de página interna */
+.page-title{background:var(--magenta);color:var(--blanco);border-bottom:8px solid var(--lima);padding:50px 0}
+.page-title nav a{color:var(--blanco)}
+
+/* Tabla */
+.tabla-scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:0}
+th,td{padding:14px;text-align:left;border-bottom:1px solid var(--rosa);font-size:16px}
+th{background:var(--tinta);color:var(--blanco)}
+tbody tr:nth-child(even){background:var(--papel)}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+
+/* Contacto y formulario */
+.contacto-flex{display:flex;gap:50px}
+.contacto-datos{flex:2}
+.contacto-datos ul{list-style:none;margin-top:16px}
+.contacto-datos li{margin-bottom:10px}
+.contacto-datos i{color:var(--magenta);width:24px}
+.formulario{flex:3;background:var(--papel);border:2px solid var(--rosa);border-radius:20px;padding:30px}
+.form-grupo{margin-bottom:18px}
+.form-grupo label{display:block;font-weight:700;margin-bottom:4px}
+.form-control{width:100%;font:inherit;padding:12px;border:2px solid var(--tinta);border-radius:10px;background:var(--blanco);color:var(--tinta)}
+.form-control:invalid:not(:placeholder-shown){border-color:var(--magenta)}
+.mensaje{margin-top:18px;padding:14px;border-radius:10px;background:var(--lima);color:var(--tinta);font-weight:700}
+.mensaje[hidden]{display:none}
+
+/* Pie */
+.pie{background:var(--tinta);color:var(--rosa);padding:36px 0;text-align:center}
+.pie p{font-size:15px}
+.scroll-up{position:fixed;bottom:24px;right:24px;width:46px;height:46px;border-radius:50%;background:var(--magenta);color:var(--blanco);text-align:center;line-height:46px;text-decoration:none}
+.scroll-up[hidden]{display:none}
+
+/* Responsive */
+@media (max-width:992px){
+  .header-toggle{display:block}
+  .header-menu{position:absolute;right:0;top:100%;width:240px;background:var(--blanco);border:2px solid var(--rosa);border-radius:14px;padding:8px;visibility:hidden;opacity:0;transform:translateY(-10px);transition:.3s}
+  .header-menu.active{visibility:visible;opacity:1;transform:none}
+  .header-menu a{display:block;text-align:center;padding:14px}
+  .galeria{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .container{width:92%}
+  .seccion{padding:50px 0}
+  h1{font-size:34px} h2{font-size:26px}
+  .portada{padding-top:40px}
+  .portada-flex,.contacto-flex{flex-direction:column;align-items:stretch;gap:30px}
+  .portada-texto{padding-bottom:0}
+  .portada-foto{width:70%;margin:auto}
+  .pasos{grid-template-columns:1fr}
+  .boton-claro{margin-left:0}
+}
+@media (max-width:560px){
+  .galeria{grid-template-columns:1fr}
+  .topbar-flex{flex-direction:column;align-items:center}
+  .topbar-redes a{margin:0 7px}
+  th,td{padding:10px 8px;font-size:14px}
+  .formulario{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
