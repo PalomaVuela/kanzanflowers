@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos | Kanzan Florería</title>
+    <meta name="description" content="Florería en Lima con arreglos florales personalizados para cada ocasión.">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-flex">
+            <div><a href="tel:+51987654321"><i class="fa-solid fa-phone"></i> (+51) 987 654 321</a>
+            <a href="mailto:hola@kanzanfloreria.pe"><i class="fa-regular fa-envelope"></i> hola@kanzanfloreria.pe</a></div>
+            <div class="topbar-redes">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                <a href="https://wa.me/51987654321" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp fa-lg"></i></a>
+            </div>
+        </div>
+    </header>
+    <header class="cabecera">
+        <div class="container header-flex">
+            <a class="logo" href="index.html" title="Ir al inicio"><img src="assets/img/favicon.svg" alt="">Kanzan</a>
+            <button type="button" class="header-toggle" aria-label="Abrir menú" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+            <nav class="header-menu" aria-label="Principal">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="contacto.html" aria-current="page">Contáctanos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+    <section class="page-title"><div class="container"><h1>Contáctanos</h1><p>Cuéntanos qué arreglo quieres y te escribimos.</p>
+        <nav><a href="index.html">Inicio</a> / Contáctanos</nav></div></section>
+    <section class="seccion">
+        <div class="container contacto-flex">
+            <div class="contacto-datos">
+                <h2>Visítanos o escríbenos</h2>
+                <p>Atendemos pedidos por WhatsApp y en tienda.</p>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i>Av. Larco 1234, Miraflores, Lima</li>
+                    <li><i class="fa-regular fa-clock"></i>Lunes a sábado, 8:00 a 20:00</li>
+                    <li><i class="fa-solid fa-phone"></i>(+51) 987 654 321</li>
+                    <li><i class="fa-regular fa-envelope"></i>hola@kanzanfloreria.pe</li>
+                </ul>
+            </div>
+            <form class="formulario" id="form-pedido" action="#">
+                <h2>Pide tu arreglo</h2>
+                <div class="form-grupo"><label for="nombre">Nombre completo</label>
+                    <input class="form-control" type="text" id="nombre" name="nombre" required minlength="3" autocomplete="name"></div>
+                <div class="form-grupo"><label for="correo">Correo electrónico</label>
+                    <input class="form-control" type="email" id="correo" name="correo" required placeholder="tucorreo@ejemplo.com" autocomplete="email"></div>
+                <div class="form-grupo"><label for="servicio">Arreglo que te interesa</label>
+                    <select class="form-control" id="servicio" name="servicio" required>
+                        <option value="" selected>Seleccione un arreglo</option><option value="Ramo Kanzan">Ramo Kanzan</option><option value="Caja Primavera">Caja Primavera</option>
+                        <option value="Centro de mesa">Centro de mesa</option><option value="Arreglo de condolencias">Arreglo de condolencias</option><option value="Ramo de novia">Ramo de novia</option>
+                        <option value="Suscripción mensual">Suscripción mensual</option>
+                    </select></div>
+                <div class="form-grupo"><label for="detalles">Detalles (opcional)</label>
+                    <textarea class="form-control" id="detalles" name="detalles" rows="4" placeholder="Colores, fecha de entrega, dedicatoria..."></textarea></div>
+                <button class="boton" type="submit">Solicitar arreglo</button>
+                <p class="mensaje" id="mensaje" role="status" hidden></p>
+            </form>
+        </div>
+    </section>
+    </main>
+    <footer class="pie">
+        <div class="container"><p>&copy; 2026 Kanzan Florería · Av. Larco 1234, Miraflores, Lima · Todos los derechos reservados</p></div>
+    </footer>
+    <a href="#" class="scroll-up" aria-label="Subir"><i class="fa-solid fa-angle-up"></i></a>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

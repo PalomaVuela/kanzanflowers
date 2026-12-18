@@ -1,1 +1,81 @@
-<h1>github page</h1>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Kanzan Florería</title>
+    <meta name="description" content="Florería en Lima con arreglos florales personalizados para cada ocasión.">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-flex">
+            <div><a href="tel:+51987654321"><i class="fa-solid fa-phone"></i> (+51) 987 654 321</a>
+            <a href="mailto:hola@kanzanfloreria.pe"><i class="fa-regular fa-envelope"></i> hola@kanzanfloreria.pe</a></div>
+            <div class="topbar-redes">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                <a href="https://wa.me/51987654321" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp fa-lg"></i></a>
+            </div>
+        </div>
+    </header>
+    <header class="cabecera">
+        <div class="container header-flex">
+            <a class="logo" href="index.html" title="Ir al inicio"><img src="assets/img/favicon.svg" alt="">Kanzan</a>
+            <button type="button" class="header-toggle" aria-label="Abrir menú" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+            <nav class="header-menu" aria-label="Principal">
+                <a href="index.html" aria-current="page">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="contacto.html">Contáctanos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+    <section class="portada">
+        <div class="container portada-flex">
+            <div class="portada-texto">
+                <h1>Arreglos florales hechos a tu medida</h1>
+                <p>Kanzan es una florería de Lima. Personalizamos cada ramo y cada caja: tú eliges la ocasión, los colores y el mensaje, y lo entregamos fresco.</p>
+                <a class="boton" href="catalogo.html">Ver catálogo</a><a class="boton boton-claro" href="contacto.html">Pedir mi arreglo</a>
+            </div>
+            <div class="portada-foto"><img src="assets/img/portada.jpg" alt="Flores de cerezo rosadas y hojas cobrizas sobre un cielo azul"></div>
+        </div>
+    </section>
+    <section class="seccion">
+        <div class="container">
+            <h2>Servicios de personalización</h2>
+            <p class="intro">Cada arreglo se diseña contigo. Estos son los tres servicios más pedidos.</p>
+            <div class="galeria"><article class="tarjeta"><img src="assets/img/flor1.jpg" alt="Ramos a tu medida">
+                <div class="tarjeta-cuerpo"><h3>Ramos a tu medida</h3><p>Elige flores, colores y tamaño; armamos el ramo con la dedicatoria que quieras.</p></div>
+            </article><article class="tarjeta"><img src="assets/img/flor2.jpg" alt="Cajas y arreglos de regalo">
+                <div class="tarjeta-cuerpo"><h3>Cajas y arreglos de regalo</h3><p>Composiciones listas para regalar, con tarjeta personalizada y empaque cuidado.</p></div>
+            </article><article class="tarjeta"><img src="assets/img/flor5.jpg" alt="Flores para eventos y bodas">
+                <div class="tarjeta-cuerpo"><h3>Flores para eventos y bodas</h3><p>Centros de mesa, ramos de novia y decoración floral según tu paleta.</p></div>
+            </article></div>
+        </div>
+    </section>
+    <section class="seccion seccion-rosa">
+        <div class="container">
+            <h2>Cómo pedir tu arreglo</h2>
+            <ol class="pasos">
+                <li><strong>Cuéntanos la ocasión</strong><p>Fecha, presupuesto y a quién va dirigido.</p></li>
+                <li><strong>Elige flores y colores</strong><p>Te proponemos opciones de nuestro catálogo y las ajustamos.</p></li>
+                <li><strong>Recíbelo en Lima</strong><p>Entregamos en el distrito y horario que indiques.</p></li>
+            </ol>
+            <a class="boton" href="contacto.html">Pedir mi arreglo</a>
+        </div>
+    </section>
+    </main>
+    <footer class="pie">
+        <div class="container"><p>&copy; 2026 Kanzan Florería · Av. Larco 1234, Miraflores, Lima · Todos los derechos reservados</p></div>
+    </footer>
+    <a href="#" class="scroll-up" aria-label="Subir"><i class="fa-solid fa-angle-up"></i></a>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
